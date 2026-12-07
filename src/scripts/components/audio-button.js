@@ -11,7 +11,7 @@ export default class AudioButton {
    * @param {object} callbacks Callbacks.
    */
   constructor(params = {}, callbacks = {}) {
-    this.params = extend({}, params );
+    this.params = extend({}, params);
 
     callbacks.onClicked = callbacks.onClicked || (() => {});
 
